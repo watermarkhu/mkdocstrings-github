@@ -37,7 +37,7 @@ dependencies = [
 
 [dependency-groups]
 dev = [
-    "ty==0.0.115",
+    "ty==1.5.0",
     "ruff~=0.17.0",
     "prek>=0.2.1",
     "pydantic~=2.12",
